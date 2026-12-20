@@ -3,7 +3,7 @@
 
 package:
   name: r-ggdensity
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4ce2fda3bbc116bc9a985ac2aa52c7588354e680aa8eecba5925b68d11194dea
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
